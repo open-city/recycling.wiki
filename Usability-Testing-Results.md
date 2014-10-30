@@ -15,6 +15,7 @@ People thought that they could use this app to:
 * Understood "Where is my Recycling?" as a question the app would answer
 * To report whether recycling is being picked up
 * To find out if recycling is being recycled or mixed in with trash
+* Where to put recycling
 
 Using the word "Report"
 * Participants said the word "report" sounds official and led them to believe that they are making an official report to the city. 
@@ -23,10 +24,19 @@ Using the word "Report"
 * One participant wondered if someone would "come for" his landlord if he submitted a report.
 
 Front-Page Intro Text
-* Participant thought it should be more dramatic, journalistic
+* Participant thought it should be more dramatic, journalistic, i.e. "Did you know your landlord is breaking the law?" and rename Burke-Hansen ordinance to "According to Chicago law.."
 * Participant thought there should be shorter, more concise sentences. Maybe pointed questions in larger type. 
 * One participant suggested a splash page that introduces the app
-* 
+* Should make it clear that only those in 5+ unit buildings should make reports
+* Do some bolding in text to bring out important points
+
+
+Easy fixes:
+* Confirmation Page - Take away "Start Over" button 
+* Confirmation Page - Take away x in right-hand corner of side panel
+* Add dates to comments
+* Take out that search bar that appears on the reporting page after someone clicks "Find my building" on the first page. [ sorry! :-1: ]
+
 
 
 

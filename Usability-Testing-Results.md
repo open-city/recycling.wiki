@@ -34,7 +34,9 @@ Front-Page Intro Text
 * Clarify expected outcomes of having pins
 
 "Share Your Report" button
-* 
+* People associate "Share Your Report" with sharing on social media. "Share" is a loaded term.
+
+
 
 
 Clicking Pins on Map

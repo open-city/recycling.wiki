@@ -1,4 +1,4 @@
-These are the results of the usability tests Claire conducted on October 28, 2014
+These are the results of the usability tests I conducted on October 28, 2014
 
 5 in-person usability tests were conducted at Open Government Hack Night. You can find the usability test script here: 
 

@@ -47,7 +47,7 @@ Easy fixes:
 * Confirmation Page - Take away "Start Over" button 
 * Confirmation Page - Take away x in right-hand corner of side panel
 * Add dates to comments
-* Take out that search bar that appears on the reporting page after someone clicks "Find my building" on the first page. [ sorry! :-1: Totes my bad.]
+* Take out that search bar that appears on the reporting page after someone clicks "Find my building" on the first page. [ sorry! :-1:]
 
 
 

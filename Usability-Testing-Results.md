@@ -4,8 +4,8 @@ These are the results of the usability tests I conducted on October 28, 2014
 
 Issues:
 
-Site Name
-Where is my Recycling? misleads people about the purpose of the site.
+Site Name  
+"Where is my Recycling?" misleads people about the purpose of the site.  
 People thought that they could use this app to: 
 * Determine whether there is an opportunity to recycle at a building
 * Find out where their recycling or recycling cart is

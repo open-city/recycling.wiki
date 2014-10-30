@@ -24,11 +24,21 @@ Using the word "Report"
 * One participant wondered if someone would "come for" his landlord if he submitted a report.
 
 Front-Page Intro Text
-* Participant thought it should be more dramatic, journalistic, i.e. "Did you know your landlord is breaking the law?" and rename Burke-Hansen ordinance to "According to Chicago law.."
+* Participant thought it should be more dramatic, journalistic, i.e. "Did you know your landlord is breaking the law?" and change Burke-Hansen ordinance text to "According to Chicago law.."
 * Participant thought there should be shorter, more concise sentences. Maybe pointed questions in larger type. 
 * One participant suggested a splash page that introduces the app
 * Should make it clear that only those in 5+ unit buildings should make reports
 * Do some bolding in text to bring out important points
+* Clarify what it means to report a building
+* Clarify the objective of creating the visualizations of the pins (reports) on the map
+* Clarify expected outcomes of having pins
+
+"Share Your Report" button
+* 
+
+
+Clicking Pins on Map
+* 
 
 
 Easy fixes:

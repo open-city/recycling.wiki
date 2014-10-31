@@ -45,8 +45,8 @@ Easy fixes:
 * Add dates to comments
 * Take out that search bar that appears on the reporting page after someone clicks "Find my building" on the first page. [ sorry! :-1:]
 * On the Submit Your Report page  
-** when there is one report it should state "1 **person** (singular) **reports** (plural) NO recycling"
-** when there is more than one report it should stat "2 **people** (plural) **report** (singular) NO recycling"
+** when there is one report it should state "1 **person** (singular) **reports** (plural) NO recycling"  
+** when there is more than one report it should state "2 **people** (plural) **report** (singular) NO recycling"
 
 
 

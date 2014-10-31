@@ -36,19 +36,17 @@ Front-Page Intro Text
 "Share Your Report" button
 * People associate "Share Your Report" with sharing on social media. "Share" is a loaded term.
 
-
-
-
 Clicking Pins on Map
-* 
-
+* People wanted to see full report information (including comments) when they clicked on a map pin
 
 Easy fixes:
 * Confirmation Page - Take away "Start Over" button 
 * Confirmation Page - Take away x in right-hand corner of side panel
 * Add dates to comments
 * Take out that search bar that appears on the reporting page after someone clicks "Find my building" on the first page. [ sorry! :-1:]
-
+* On the Submit Your Report page  
+** when there is one report it should state "1 **person** (singular) **reports** (plural) NO recycling"
+** when there is more than one report it should stat "2 **people** (plural) **report** (singular) NO recycling"
 
 
 

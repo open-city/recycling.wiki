@@ -38,6 +38,7 @@ Front-Page Intro Text
 
 Clicking Pins on Map
 * People wanted to see full report information (including comments) when they clicked on a map pin
+* People wanted to see dates on comments so they know how old comments are
 
 Easy fixes:
 * Confirmation Page - Take away "Start Over" button 

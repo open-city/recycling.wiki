@@ -26,7 +26,7 @@ Using the word "Report"
 * Participants also wondered what happens as a result of them submitting a report.  
 * One participant wondered if someone would "come for" his landlord if he submitted a report.
 
-Recommendation:
+Recommendation:  
 Replace the front-page text of "Report It" to "Tell us about it" or "Add your report to our registry"  
 Alter the front-page text to help people understand where exactly their report is going, which is - to us, and the internet. Not the city.  
 Explain more clearly why people should make reports.  

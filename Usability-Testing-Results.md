@@ -52,13 +52,16 @@ Explain or link to who "we" are.
 * People associate "Share Your Report" with sharing on social media. "Share" is a loaded term.
 
 Recommendations:
-Rename button to "Add your report to our registry" (that's kinda long)
-"Add your report to the map"
-Meh, Shareabouts.com says "share your report" ...
+Rename button to "Add your report to our registry" (that's kinda long)  
+"Add your report to the map"  
+Meh, Shareabouts.com says "share your report" ...  
 
 Clicking Pins on Map
 * People wanted to see full report information (including comments) when they clicked on a map pin
 * People wanted to see dates on comments so they know how old comments are
+
+Recommendation:
+Give full report information (in side panel) when people click on pins.  
 
 Easy fixes:
 * Confirmation Page - Take away "Start Over" button 

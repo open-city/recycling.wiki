@@ -17,11 +17,19 @@ People thought that they could use this app to:
 * To find out if recycling is being recycled or mixed in with trash
 * Where to put recycling
 
+Recommendation:  
+Rename the site to something that gives a more accurate impression of what the site's purpose and function.
+
 Using the word "Report"
 * Participants said the word "report" sounds official and led them to believe that they are making an official report to the city. 
 * Participants also questioned whom the report would be sent to
 * Participants also wondered what happens as a result of them submitting a report.  
 * One participant wondered if someone would "come for" his landlord if he submitted a report.
+
+Recommendation:
+Replace the front-page text of "Report It" to "Tell us about it" or "Add your report to our registry"
+Alter the front-page text to help people understand where exactly their report is going, which is - to us, and the internet. Not the city.
+Explain more clearly why people should make reports.
 
 Front-Page Intro Text
 * Participant thought it should be more dramatic, journalistic, i.e. "Did you know your landlord is breaking the law?" and change Burke-Hansen ordinance text to "According to Chicago law.."
@@ -33,8 +41,20 @@ Front-Page Intro Text
 * Clarify the objective of creating the visualizations of the pins (reports) on the map
 * Clarify expected outcomes of having pins
 
+Recommendations:
+Break text on front page into shorter, more concise statements. Explain clearly that this is only for people in 5+ unit buildings.  
+Explain what it means to report a building.  
+If possible, make font a little larger.  
+Bold key words.  
+Explain or link to who "we" are.   
+
 "Share Your Report" button
 * People associate "Share Your Report" with sharing on social media. "Share" is a loaded term.
+
+Recommendations:
+Rename button to "Add your report to our registry" (that's kinda long)
+"Add your report to the map"
+Meh, Shareabouts.com says "share your report" ...
 
 Clicking Pins on Map
 * People wanted to see full report information (including comments) when they clicked on a map pin

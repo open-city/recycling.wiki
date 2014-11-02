@@ -27,9 +27,9 @@ Using the word "Report"
 * One participant wondered if someone would "come for" his landlord if he submitted a report.
 
 Recommendation:
-Replace the front-page text of "Report It" to "Tell us about it" or "Add your report to our registry"
-Alter the front-page text to help people understand where exactly their report is going, which is - to us, and the internet. Not the city.
-Explain more clearly why people should make reports.
+Replace the front-page text of "Report It" to "Tell us about it" or "Add your report to our registry"  
+Alter the front-page text to help people understand where exactly their report is going, which is - to us, and the internet. Not the city.  
+Explain more clearly why people should make reports.  
 
 Front-Page Intro Text
 * Participant thought it should be more dramatic, journalistic, i.e. "Did you know your landlord is breaking the law?" and change Burke-Hansen ordinance text to "According to Chicago law.."

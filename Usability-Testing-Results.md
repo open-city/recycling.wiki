@@ -1,6 +1,6 @@
 These are the results of the usability tests I conducted on October 28, 2014
 
-5 in-person usability tests were conducted at Open Government Hack Night. You can find the usability test script [here](https://docs.google.com/document/d/1sL4Syswql1YrEh_Ol6kDydhyaPAcSTalKytBALDpkzE/edit?usp=sharing) 
+5 in-person usability tests were conducted at Open Government Hack Night. You can find the usability test script [here](https://docs.google.com/document/d/1sL4Syswql1YrEh_Ol6kDydhyaPAcSTalKytBALDpkzE/edit?usp=sharing). 
 
 Issues:
 

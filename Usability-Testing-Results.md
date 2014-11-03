@@ -4,7 +4,7 @@ These are the results of the usability tests I conducted on October 28, 2014
 
 Issues:
 
-1. Site Name  
+Site Name  
 "Where is my Recycling?" misleads people about the purpose of the site.  
 People thought that they could use this app to: 
 * Determine whether there is an opportunity to recycle at a building
@@ -17,21 +17,21 @@ People thought that they could use this app to:
 * To find out if recycling is being recycled or mixed in with trash
 * Where to put recycling
 
-1. Recommendation:  
+Recommendation:  
 * Rename the site to something that gives a more accurate impression of what the site's purpose and function.
 
-2. Using the word "Report"
+Using the word "Report"
 * Participants said the word "report" sounds official and led them to believe that they are making an official report to the city. 
 * Participants also questioned whom the report would be sent to
 * Participants also wondered what happens as a result of them submitting a report.  
 * One participant wondered if someone would "come for" his landlord if he submitted a report.
 
-2. Recommendation:  
+Recommendation:  
 * Replace the front-page text of "Report It" to "Tell us about it" or "Add your report to our registry"  
 * Alter the front-page text to help people understand where exactly their report is going, which is - to us, and the internet. Not the city.  
 * Explain more clearly why people should make reports.  
 
-3. Front-Page Intro Text
+Front-Page Intro Text
 * Participant thought it should be more dramatic, journalistic, i.e. "Did you know your landlord is breaking the law?" and change Burke-Hansen ordinance text to "According to Chicago law.."
 * Participant thought there should be shorter, more concise sentences. Maybe pointed questions in larger type. 
 * One participant suggested a splash page that introduces the app
@@ -41,26 +41,26 @@ People thought that they could use this app to:
 * Clarify the objective of creating the visualizations of the pins (reports) on the map
 * Clarify expected outcomes of having pins
 
-3. Recommendations:
+Recommendations:
 * Break text on front page into shorter, more concise statements. Explain clearly that this is only for people in 5+ unit buildings.  
 * Explain what it means to report a building.  
 * If possible, make font a little larger.  
 * Bold key words.  
 * Explain or link to who "we" are.   
 
-4. "Share Your Report" button
+"Share Your Report" button
 * People associate "Share Your Report" with sharing on social media. "Share" is a loaded term.
 
-4. Recommendations:
+Recommendations:
 Rename button to "Add your report to our registry" (that's kinda long)  
 "Add your report to the map"  
 Meh, Shareabouts.com says "share your report" ...  
 
-5. Clicking Pins on Map
+Clicking Pins on Map
 * People wanted to see full report information (including comments) when they clicked on a map pin
 * People wanted to see dates on comments so they know how old comments are
 
-5. Recommendation:
+Recommendation:
 * Give full report information (in side panel) when people click on pins.  
 
 Easy fixes:

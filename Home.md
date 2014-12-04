@@ -1,6 +1,6 @@
 ## Detailed Windows, Mac, *nix dev setup instructions
 
-These instructions are a more detailed version of what you'll find the project [README][6]
+These instructions are a more detailed version of what you'll find the project [README][10]
 
 ### Installing Node
 
@@ -63,3 +63,4 @@ After that, type `node server.js` from the project root. If all goes well, the l
 [7]: http://docs.mongodb.org/manual/administration/install-on-linux/
 [8]: http://localhost:3000
 [9]: https://github.com/open-city/recycling/#requirements
+[10]: https://github.com/open-city/recycling/blob/master/README.md

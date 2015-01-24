@@ -47,9 +47,23 @@ You can set Mongo up to run as a service, for that you can head over to [here][6
 #### Linux
 If you use Linux, this is probably not worth repeating here, just head over to Mongo's [installation guide][7] if you need assistance.
 
+### Installing Memcached
+Installing memcached is as simple as:
+```
+brew update && brew install memcached
+```
+on OSX machines. For *nix use your package manager:
+```
+apt-get update
+[sudo] apt-get install memcached
+```
+Unfortunately, Windows users will have to fend for themselves on this one but the application will still run without Memcached (on the default port, fyi). If there is a way of running Memcached on your Windows box that doesn't involve a VM or similar, please feel free to add it here.
+
+To run Memcached, just open a terminal tab or window and type `memcached` assuming the executable has been added to your path. If not, go to your machines default installation path and run the binary from there. There isn't any output from the program that is sent to stdout so don't worry if it looks like nothing is happening.
+ 
 ### Dev Setup
 
-Assuming you've gotten this far with no trouble, you can now follow the steps in the README under "Getting Started". CD into the application directory and type `npm install`. Again, you'll see a bunch of text fly by while all of your project-specific dependencies are installed (they're defined in the file package.json, if you're curious)
+Assuming you've gotten this far with no trouble, you can now follow the steps in the README under "Getting Started". `cd` into the application directory and type `npm install`. Again, you'll see a bunch of text fly by while all of your project-specific dependencies are installed (they're defined in the file `package.json`, if you're curious)
 
 After that, type `node server.js` from the project root. If all goes well, the last line on the terminal should say `Express server listening on port 3000`. Once you see that, you can view the app by going to [http://localhost:3000][8] in your browser.
 

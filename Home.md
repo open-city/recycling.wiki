@@ -9,7 +9,7 @@ The simplest way is with one of Node's provided [downloadable installation packa
 ### Installing & Running Mongo
 The best way to install [Mongo][3] is  using their guides located [here][4] but there's a lot of stuff you probably won't need unless you run in to trouble.
 #### Mac Install
-The easiest way to install Mongo is  using [homebrew][]. To install homebrew, scroll all the way to the bottom of that page to where it says "Install Homebrew" and paste that line into a terminal window. Once homebrew is installed, type into the terminal:
+The easiest way to install Mongo is  using [homebrew][5]. To install homebrew, scroll all the way to the bottom of that page to where it says "Install Homebrew" and paste that line into a terminal window. Once homebrew is installed, type into the terminal:
 
     brew update && brew install mongodb
 

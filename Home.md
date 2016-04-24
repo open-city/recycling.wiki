@@ -9,7 +9,7 @@ The simplest way is with one of Node's provided [downloadable installation packa
 ### Installing & Running Mongo
 The best way to install [Mongo][3] is  using their guides located [here][4] but there's a lot of stuff you probably won't need unless you run in to trouble.
 #### Mac Install
-The easiest way to install Mongo is  using [homebrew][5]. To install homebrew, scroll all the way to the bottom of that page to where it says "Install Homebrew" and paste that line into a terminal window. Once homebrew is installed, type into the terminal:
+The easiest way to install Mongo is  using [homebrew][11]. To install homebrew, scroll all the way to the bottom of that page to where it says "Install Homebrew" and paste that line into a terminal window. Once homebrew is installed, type into the terminal:
 
     brew update && brew install mongodb
 
@@ -71,10 +71,10 @@ After that, type `node server.js` from the project root. If all goes well, the l
 [2]: https://www.digitalocean.com/community/tutorials/how-to-install-node-js-with-nvm-node-version-manager-on-a-vps#installation
 [3]: https://www.mongodb.org/
 [4]: http://docs.mongodb.org/manual/installation/
-[5]: http://brew.sh/
 [5]: http://www.mongodb.org/downloads
 [6]: http://docs.mongodb.org/manual/tutorial/install-mongodb-on-windows/#configure-a-windows-service-for-mongodb
 [7]: http://docs.mongodb.org/manual/administration/install-on-linux/
 [8]: http://localhost:3000
 [9]: https://github.com/open-city/recycling/#requirements
 [10]: https://github.com/open-city/recycling/blob/master/README.md
+[11]: http://brew.sh/
